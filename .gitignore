@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+
+#Cache/temp
+.cache/
+pytest_cache/
+tmp/
+temp/
